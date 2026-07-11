@@ -1,61 +1,111 @@
-# CodeIgniter 4 Framework
+# Wupaq - Landing Page & Plataforma Logística 🚀
 
-## What is CodeIgniter?
+¡Bienvenido al repositorio de la página de aterrizaje oficial de **Wupaq**! 
 
-CodeIgniter is a PHP full-stack web framework that is light, fast, flexible and secure.
-More information can be found at the [official site](https://codeigniter.com).
+Wupaq es una plataforma logística inteligente diseñada para simplificar y optimizar la gestión de envíos de empresas mexicanas. Desde un solo lugar, los usuarios pueden cotizar tarifas, generar guías de múltiples paqueterías y realizar el rastreo de envíos en tiempo real sin contratos forzosos ni volúmenes mínimos.
 
-This repository holds the distributable version of the framework.
-It has been built from the
-[development repository](https://github.com/codeigniter4/CodeIgniter4).
+---
 
-More information about the plans for version 4 can be found in [CodeIgniter 4](https://forum.codeigniter.com/forumdisplay.php?fid=28) on the forums.
+## 🌟 Características Clave de la Plataforma
 
-You can read the [user guide](https://codeigniter.com/user_guide/)
-corresponding to the latest version of the framework.
+*   **Cotización Instantánea Multi-Carrier:** Compara en segundos precios y tiempos de entrega de más de 9 paqueterías líderes (DHL, FedEx, Estafeta, UPS, J&T Express, Paquetexpress, 99 Minutos, etc.) para ahorrar hasta un 35% por guía.
+*   **Generación de Guías al Instante:** Creación y descarga de etiquetas en PDF listas para imprimir.
+*   **Rastreo Unificado en Tiempo Real:** Panel de control centralizado para supervisar el estado actual, transportista y ruta de todos tus paquetes.
+*   **Alertas Proactivas:** Notificaciones automáticas de actualización de estado tanto para el remitente como para el destinatario.
+*   **Mapa Interactivo de Cobertura:** Visualización de cobertura nacional en los 32 estados de México impulsada por mapas interactivos.
+*   **Soporte Humano Dedicado:** Equipo de asistencia real para resolver cualquier duda o inconveniente en la operación diaria.
 
-## Important Change with index.php
+---
 
-`index.php` is no longer in the root of the project! It has been moved inside the *public* folder,
-for better security and separation of components.
+## 🛠️ Tecnologías y Librerías Utilizadas
 
-This means that you should configure your web server to "point" to your project's *public* folder, and
-not to the project root. A better practice would be to configure a virtual host to point there. A poor practice would be to point your web server to the project root and expect to enter *public/...*, as the rest of your logic and the
-framework are exposed.
+El proyecto está construido utilizando tecnologías modernas, ligeras y de alta velocidad:
 
-**Please** read the user guide for a better explanation of how CI4 works!
+*   **Backend:** [CodeIgniter 4](https://codeigniter.com) (PHP 8.2+). Framework MVC rápido, seguro y con baja huella de carbono.
+*   **Base de datos / API:** Integración con endpoints y servicios internos de cotización (`POST /api/quote`).
+*   **Frontend:** HTML5 semántico, CSS3 Vanilla (con efectos interactivos avanzados y diseño responsivo) y JavaScript moderno.
+*   **Mapas:** [Leaflet.js](https://leafletjs.com/) para el renderizado del mapa de cobertura nacional de envíos en México.
 
-## Repository Management
+---
 
-We use GitHub issues, in our main repository, to track **BUGS** and to track approved **DEVELOPMENT** work packages.
-We use our [forum](http://forum.codeigniter.com) to provide SUPPORT and to discuss
-FEATURE REQUESTS.
+## 📁 Estructura del Proyecto
 
-This repository is a "distribution" one, built by our release preparation script.
-Problems with it can be raised on our forum, or as issues in the main repository.
+La arquitectura del proyecto sigue el patrón MVC de CodeIgniter 4:
 
-## Contributing
+```text
+├── app/
+│   ├── Config/          # Archivos de configuración (Rutas, Base de Datos, etc.)
+│   ├── Controllers/     # Controladores (Home.php, Quote.php, etc.)
+│   ├── Models/          # Modelos de datos
+│   └── Views/           # Vistas estructuradas por secciones
+│       └── landing/     # Vistas de la Landing Page (index, cookies, rastreo, empresa, etc.)
+├── public/              # Directorio raíz del servidor Web (Archivos accesibles públicamente)
+│   ├── assets/          # Imágenes, logos de carriers y recursos multimedia
+│   ├── styles.css       # Estilos visuales globales de la Landing Page
+│   ├── script.js        # Lógica interactiva del menú, cotizador y mapas
+│   └── index.php        # Punto de entrada frontal del framework
+├── composer.json        # Dependencias de PHP y librerías externas
+├── env                  # Plantilla de configuración de variables de entorno
+└── spark                # Utilidad de línea de comandos de CodeIgniter 4
+```
 
-We welcome contributions from the community.
+---
 
-Please read the [*Contributing to CodeIgniter*](https://github.com/codeigniter4/CodeIgniter4/blob/develop/CONTRIBUTING.md) section in the development repository.
+## 💻 Requisitos del Sistema
 
-## Server Requirements
+*   **PHP:** Versión 8.2 o superior.
+*   **Extensiones de PHP requeridas:**
+    *   `intl` (Requerido por CodeIgniter para traducciones y formateo)
+    *   `mbstring` (Manipulación de strings multibyte)
+    *   `json` (Habilitado por defecto)
+    *   `curl` o `libcurl` (Para las peticiones externas al API de cotizaciones)
+    *   `mysqlnd` (Si se requiere conexión directa a base de datos MySQL)
 
-PHP version 8.2 or higher is required, with the following extensions installed:
+---
 
-- [intl](http://php.net/manual/en/intl.requirements.php)
-- [mbstring](http://php.net/manual/en/mbstring.installation.php)
+## ⚙️ Instalación y Configuración Local
 
-> [!WARNING]
-> - The end of life date for PHP 7.4 was November 28, 2022.
-> - The end of life date for PHP 8.0 was November 26, 2023.
-> - The end of life date for PHP 8.1 was December 31, 2025.
-> - If you are still using below PHP 8.2, you should upgrade immediately.
-> - The end of life date for PHP 8.2 will be December 31, 2026.
+Sigue estos pasos para levantar el entorno de desarrollo localmente:
 
-Additionally, make sure that the following extensions are enabled in your PHP:
+1.  **Clona el repositorio:**
+    ```bash
+    git clone git@github.com:wupaq/landingpage.git
+    cd landingpage
+    ```
 
-- json (enabled by default - don't turn it off)
-- [mysqlnd](http://php.net/manual/en/mysqlnd.install.php) if you plan to use MySQL
-- [libcurl](http://php.net/manual/en/curl.requirements.php) if you plan to use the HTTP\CURLRequest library
+2.  **Instala las dependencias mediante Composer:**
+    ```bash
+    composer install
+    ```
+
+3.  **Configura las variables de entorno:**
+    Copia la plantilla `env` a un archivo `.env` en la raíz del proyecto:
+    ```bash
+    cp env .env
+    ```
+    Abre `.env` y configura el entorno de desarrollo y la URL base:
+    ```env
+    CI_ENVIRONMENT = development
+    app.baseURL = 'http://localhost:8080/'
+    ```
+
+4.  **Inicia el servidor local de desarrollo:**
+    ```bash
+    php spark serve
+    ```
+    La aplicación estará disponible en tu navegador en: [http://localhost:8080](http://localhost:8080).
+
+---
+
+## 🔒 Buenas Prácticas de Seguridad y Producción
+
+> [!IMPORTANT]
+> El archivo `index.php` de entrada se encuentra dentro de la carpeta `/public`. 
+>
+> Para despliegues en producción, **configura tu servidor web (Apache, Nginx, etc.) para que apunte directamente al directorio `/public`** y no a la raíz del proyecto. Esto protege el núcleo de la aplicación (`/app` y `/system`) previniendo accesos directos no autorizados a archivos del framework.
+
+---
+
+## 📄 Licencia
+
+Este proyecto está bajo la licencia correspondiente detallada en el archivo [LICENSE](file:///Users/jeanpauldelaye/Desktop/PROYECTOS%202026/WUPAQ/WEB/LICENSE).
