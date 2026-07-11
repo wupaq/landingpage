@@ -1,0 +1,215 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" preserveAspectRatio="xMidYMid slice" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif">
+  <defs>
+    <linearGradient id="avatar" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B74E8"/>
+      <stop offset="100%" stop-color="#7E88F2"/>
+    </linearGradient>
+    <linearGradient id="sosBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#7B74E8" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#7E88F2" stop-opacity="0.04"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Background -->
+  <rect width="1600" height="1000" fill="#FAFAF7"/>
+
+  <!-- ───── TOP BAR ───── -->
+  <rect x="0" y="0" width="1600" height="72" fill="#FFFFFF"/>
+  <rect x="0" y="71" width="1600" height="1" fill="rgba(123,116,232,0.15)"/>
+
+  <!-- Wordmark -->
+  <text x="32" y="44" font-size="22" font-weight="700" fill="#5A52C7" letter-spacing="-0.5">wupaq</text>
+
+  <!-- Search -->
+  <rect x="540" y="22" width="520" height="34" rx="8" fill="rgba(123,116,232,0.06)" stroke="rgba(123,116,232,0.12)"/>
+  <circle cx="566" cy="39" r="6" fill="none" stroke="#7B74E8" stroke-width="2"/>
+  <line x1="571" y1="44" x2="576" y2="49" stroke="#7B74E8" stroke-width="2" stroke-linecap="round"/>
+  <text x="588" y="44" font-size="13" fill="rgba(26,26,46,0.4)">Buscar envíos, paqueterías…</text>
+
+  <!-- Bell + Avatar -->
+  <path d="M 1530 30 c -2 0 -4 2 -4 4 c 0 5 -2 7 -2 7 h 12 s -2 -1 -2 -7 c 0 -2 -2 -4 -4 -4 z" fill="none" stroke="#1A1A2E" stroke-width="1.5" stroke-linejoin="round"/>
+  <path d="M 1532 44 a 1.5 1.5 0 0 0 2.6 0" fill="none" stroke="#1A1A2E" stroke-width="1.5"/>
+  <circle cx="1564" cy="36" r="14" fill="url(#avatar)"/>
+
+  <!-- ───── SIDEBAR ───── -->
+  <rect x="0" y="72" width="220" height="928" fill="#FFFFFF"/>
+  <rect x="219" y="72" width="1" height="928" fill="rgba(123,116,232,0.10)"/>
+
+  <!-- ENVIAR section -->
+  <text x="20" y="110" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="rgba(26,26,46,0.4)">ENVIAR</text>
+
+  <!-- Active item -->
+  <rect x="12" y="124" width="196" height="34" rx="6" fill="rgba(123,116,232,0.12)"/>
+  <text x="28" y="146" font-size="14" font-weight="700" fill="#5A52C7">+</text>
+  <text x="48" y="146" font-size="13" font-weight="600" fill="#5A52C7">Cotizar y crear</text>
+
+  <!-- Inactive items -->
+  <rect x="22" y="170" width="14" height="14" rx="2" fill="none" stroke="rgba(26,26,46,0.65)" stroke-width="1.5"/>
+  <text x="48" y="183" font-size="13" fill="rgba(26,26,46,0.65)">Órdenes</text>
+
+  <rect x="22" y="200" width="14" height="14" rx="2" fill="none" stroke="rgba(26,26,46,0.65)" stroke-width="1.5"/>
+  <line x1="25" y1="205" x2="33" y2="205" stroke="rgba(26,26,46,0.65)" stroke-width="1"/>
+  <line x1="25" y1="209" x2="33" y2="209" stroke="rgba(26,26,46,0.65)" stroke-width="1"/>
+  <text x="48" y="213" font-size="13" fill="rgba(26,26,46,0.65)">Recolecciones</text>
+
+  <!-- GESTIÓN section -->
+  <text x="20" y="260" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" letter-spacing="1.5" fill="rgba(26,26,46,0.4)">GESTIÓN</text>
+
+  <path d="M 28 282 l -4 8 h 5 l -3 8 l 7 -10 h -5 l 3 -6 z" fill="rgba(26,26,46,0.65)"/>
+  <text x="48" y="298" font-size="13" fill="rgba(26,26,46,0.65)">Automatizaciones</text>
+
+  <rect x="22" y="316" width="14" height="10" rx="2" fill="none" stroke="rgba(26,26,46,0.65)" stroke-width="1.5"/>
+  <line x1="25" y1="320" x2="25" y2="316" stroke="rgba(26,26,46,0.65)" stroke-width="1.5"/>
+  <line x1="33" y1="320" x2="33" y2="316" stroke="rgba(26,26,46,0.65)" stroke-width="1.5"/>
+  <text x="48" y="328" font-size="13" fill="rgba(26,26,46,0.65)">Conexiones</text>
+
+  <circle cx="29" cy="350" r="4" fill="none" stroke="rgba(26,26,46,0.65)" stroke-width="1.5"/>
+  <path d="M 25 343 l 8 14 M 25 357 l 8 -14" stroke="rgba(26,26,46,0.65)" stroke-width="1.5"/>
+  <text x="48" y="355" font-size="13" fill="rgba(26,26,46,0.65)">Configuración</text>
+
+  <!-- ───── MAIN AREA ───── -->
+  <text x="252" y="116" font-size="16" font-weight="600" fill="#1A1A2E">Resultados de cotización</text>
+  <text x="1240" y="116" text-anchor="end" font-size="12" fill="rgba(26,26,46,0.45)">12 paqueterías encontradas</text>
+
+  <!-- Carrier card 1 — FedEx (recommended) -->
+  <g transform="translate(252, 138)">
+    <rect width="988" height="78" rx="10" fill="#FFFFFF" stroke="#7B74E8" stroke-width="1.5"/>
+    <!-- Badge -->
+    <rect x="876" y="-8" width="100" height="18" rx="4" fill="#7B74E8"/>
+    <text x="926" y="4" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9" font-weight="700" fill="#FFFFFF" letter-spacing="1.2">RECOMENDADO</text>
+    <!-- Logo box -->
+    <rect x="14" y="14" width="50" height="50" rx="8" fill="#F6F5EF"/>
+    <text x="39" y="46" text-anchor="middle" font-size="14" font-weight="800" fill="#4D148C">FedEx</text>
+    <!-- Name + service -->
+    <text x="84" y="38" font-size="14" font-weight="600" fill="#1A1A2E">FedEx</text>
+    <text x="84" y="56" font-size="11" fill="rgba(26,26,46,0.5)">Express Saver</text>
+    <!-- ETA -->
+    <text x="700" y="38" font-size="12" font-weight="600" fill="#1A1A2E">1-2 días</text>
+    <text x="700" y="54" font-size="10" fill="rgba(26,26,46,0.5)">Entrega estimada</text>
+    <!-- Price -->
+    <text x="820" y="38" font-size="15" font-weight="700" fill="#1A1A2E">$189</text>
+    <text x="820" y="54" font-size="10" fill="rgba(26,26,46,0.5)">MXN</text>
+    <!-- Button -->
+    <rect x="884" y="24" width="90" height="30" rx="6" fill="#5A52C7"/>
+    <text x="929" y="44" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Crear envío</text>
+  </g>
+
+  <!-- Carrier card 2 — DHL -->
+  <g transform="translate(252, 232)">
+    <rect width="988" height="78" rx="10" fill="#FFFFFF" stroke="rgba(123,116,232,0.1)"/>
+    <rect x="14" y="14" width="50" height="50" rx="8" fill="#F6F5EF"/>
+    <text x="39" y="48" text-anchor="middle" font-size="14" font-weight="800" fill="#D40511">DHL</text>
+    <text x="84" y="38" font-size="14" font-weight="600" fill="#1A1A2E">DHL</text>
+    <text x="84" y="56" font-size="11" fill="rgba(26,26,46,0.5)">Domestic Express</text>
+    <text x="700" y="38" font-size="12" font-weight="600" fill="#1A1A2E">1-2 días</text>
+    <text x="700" y="54" font-size="10" fill="rgba(26,26,46,0.5)">Entrega estimada</text>
+    <text x="820" y="38" font-size="15" font-weight="700" fill="#1A1A2E">$215</text>
+    <text x="820" y="54" font-size="10" fill="rgba(26,26,46,0.5)">MXN</text>
+    <rect x="884" y="24" width="90" height="30" rx="6" fill="#5A52C7"/>
+    <text x="929" y="44" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Crear envío</text>
+  </g>
+
+  <!-- Carrier card 3 — Estafeta -->
+  <g transform="translate(252, 326)">
+    <rect width="988" height="78" rx="10" fill="#FFFFFF" stroke="rgba(123,116,232,0.1)"/>
+    <rect x="14" y="14" width="50" height="50" rx="8" fill="#F6F5EF"/>
+    <text x="39" y="46" text-anchor="middle" font-size="11" font-weight="800" fill="#E30613">Estaf.</text>
+    <text x="84" y="38" font-size="14" font-weight="600" fill="#1A1A2E">Estafeta</text>
+    <text x="84" y="56" font-size="11" fill="rgba(26,26,46,0.5)">Día siguiente</text>
+    <text x="700" y="38" font-size="12" font-weight="600" fill="#1A1A2E">2-3 días</text>
+    <text x="700" y="54" font-size="10" fill="rgba(26,26,46,0.5)">Entrega estimada</text>
+    <text x="820" y="38" font-size="15" font-weight="700" fill="#1A1A2E">$142</text>
+    <text x="820" y="54" font-size="10" fill="rgba(26,26,46,0.5)">MXN</text>
+    <rect x="884" y="24" width="90" height="30" rx="6" fill="#5A52C7"/>
+    <text x="929" y="44" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Crear envío</text>
+  </g>
+
+  <!-- Carrier card 4 — 99Minutos -->
+  <g transform="translate(252, 420)">
+    <rect width="988" height="78" rx="10" fill="#FFFFFF" stroke="rgba(123,116,232,0.1)"/>
+    <rect x="14" y="14" width="50" height="50" rx="8" fill="#F6F5EF"/>
+    <text x="39" y="46" text-anchor="middle" font-size="13" font-weight="800" fill="#1A1A2E">99'</text>
+    <text x="84" y="38" font-size="14" font-weight="600" fill="#1A1A2E">99Minutos</text>
+    <text x="84" y="56" font-size="11" fill="rgba(26,26,46,0.5)">Same Day CDMX</text>
+    <text x="700" y="38" font-size="12" font-weight="600" fill="#1A1A2E">Hoy</text>
+    <text x="700" y="54" font-size="10" fill="rgba(26,26,46,0.5)">Entrega estimada</text>
+    <text x="820" y="38" font-size="15" font-weight="700" fill="#1A1A2E">$98</text>
+    <text x="820" y="54" font-size="10" fill="rgba(26,26,46,0.5)">MXN</text>
+    <rect x="884" y="24" width="90" height="30" rx="6" fill="#5A52C7"/>
+    <text x="929" y="44" text-anchor="middle" font-size="11" font-weight="600" fill="#FFFFFF">Crear envío</text>
+  </g>
+
+  <!-- ───── RIGHT RAIL ───── -->
+  <rect x="1264" y="72" width="336" height="928" fill="#FFFFFF"/>
+  <rect x="1264" y="72" width="1" height="928" fill="rgba(123,116,232,0.10)"/>
+
+  <!-- Card 1: Cotizar y crear -->
+  <g transform="translate(1284, 100)">
+    <rect width="296" height="220" rx="10" fill="#FAFAF7" stroke="rgba(123,116,232,0.1)"/>
+    <text x="18" y="32" font-size="14" font-weight="700" fill="#5A52C7">+</text>
+    <text x="36" y="32" font-size="13" font-weight="600" fill="#1A1A2E">Cotizar y crear</text>
+
+    <!-- L/W/H grid -->
+    <text x="18" y="60" font-size="10" fill="rgba(26,26,46,0.5)">Largo</text>
+    <rect x="18" y="66" width="84" height="28" rx="5" fill="#FFFFFF" stroke="rgba(123,116,232,0.15)"/>
+    <text x="28" y="84" font-size="11" fill="rgba(26,26,46,0.4)">cm</text>
+
+    <text x="110" y="60" font-size="10" fill="rgba(26,26,46,0.5)">Ancho</text>
+    <rect x="110" y="66" width="84" height="28" rx="5" fill="#FFFFFF" stroke="rgba(123,116,232,0.15)"/>
+    <text x="120" y="84" font-size="11" fill="rgba(26,26,46,0.4)">cm</text>
+
+    <text x="202" y="60" font-size="10" fill="rgba(26,26,46,0.5)">Alto</text>
+    <rect x="202" y="66" width="84" height="28" rx="5" fill="#FFFFFF" stroke="rgba(123,116,232,0.15)"/>
+    <text x="212" y="84" font-size="11" fill="rgba(26,26,46,0.4)">cm</text>
+
+    <!-- Peso + cotizar -->
+    <text x="18" y="120" font-size="10" fill="rgba(26,26,46,0.5)">Peso</text>
+    <rect x="18" y="126" width="176" height="32" rx="5" fill="#FFFFFF" stroke="rgba(123,116,232,0.15)"/>
+    <text x="28" y="146" font-size="11" fill="rgba(26,26,46,0.4)">kg</text>
+
+    <rect x="208" y="126" width="78" height="32" rx="6" fill="#5A52C7"/>
+    <text x="247" y="146" text-anchor="middle" font-size="12" font-weight="600" fill="#FFFFFF">Cotizar</text>
+
+    <!-- Origen / Destino preview -->
+    <text x="18" y="184" font-size="10" fill="rgba(26,26,46,0.5)">Origen</text>
+    <rect x="18" y="190" width="130" height="20" rx="4" fill="#FFFFFF" stroke="rgba(123,116,232,0.15)"/>
+
+    <text x="156" y="184" font-size="10" fill="rgba(26,26,46,0.5)">Destino</text>
+    <rect x="156" y="190" width="130" height="20" rx="4" fill="#FFFFFF" stroke="rgba(123,116,232,0.15)"/>
+  </g>
+
+  <!-- Card 2: SOS Protección -->
+  <g transform="translate(1284, 340)">
+    <rect width="296" height="160" rx="10" fill="url(#sosBg)" stroke="rgba(123,116,232,0.15)"/>
+    <rect x="18" y="20" width="20" height="20" rx="4" fill="#7B74E8"/>
+    <polyline points="22,30 26,34 33,26" fill="none" stroke="#FFFFFF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="46" y="35" font-size="13" font-weight="600" fill="#1A1A2E">SOS Protección</text>
+
+    <text x="18" y="64" font-size="11" fill="rgba(26,26,46,0.55)">Protege tu envío ante daños o</text>
+    <text x="18" y="80" font-size="11" fill="rgba(26,26,46,0.55)">pérdidas inesperadas.</text>
+
+    <text x="18" y="116" font-size="10" fill="rgba(26,26,46,0.5)">Monto total</text>
+    <text x="18" y="138" font-size="14" font-weight="700" fill="#1A1A2E">$2,500 MXN</text>
+
+    <rect x="200" y="120" width="80" height="22" rx="4" fill="#7B74E8" fill-opacity="0.15" stroke="rgba(123,116,232,0.3)"/>
+    <text x="240" y="135" text-anchor="middle" font-size="10" font-weight="600" fill="#5A52C7">Activar</text>
+  </g>
+
+  <!-- Card 3: Resumen mensual -->
+  <g transform="translate(1284, 520)">
+    <rect width="296" height="160" rx="10" fill="#FAFAF7" stroke="rgba(123,116,232,0.1)"/>
+    <text x="18" y="30" font-size="13" font-weight="600" fill="#1A1A2E">Resumen del mes</text>
+    <text x="18" y="48" font-size="10" fill="rgba(26,26,46,0.5)">Abril · 2026</text>
+
+    <text x="18" y="80" font-size="10" fill="rgba(26,26,46,0.5)">Envíos</text>
+    <text x="18" y="104" font-size="20" font-weight="700" fill="#1A1A2E">1,247</text>
+    <text x="60" y="104" font-size="10" font-weight="600" fill="#10B981">+18%</text>
+
+    <text x="160" y="80" font-size="10" fill="rgba(26,26,46,0.5)">Ahorrado</text>
+    <text x="160" y="104" font-size="20" font-weight="700" fill="#1A1A2E">$23k</text>
+    <text x="208" y="104" font-size="10" font-weight="600" fill="#10B981">+22%</text>
+
+    <!-- mini sparkline -->
+    <polyline points="18,140 50,128 80,134 110,118 140,124 170,108 200,114 230,98 260,90 280,86" fill="none" stroke="#5A52C7" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>
